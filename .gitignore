@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.opus
+*.mp3
+*.log
+.venv/
+*-aligned.json
+*-words.html
